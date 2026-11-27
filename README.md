@@ -1,103 +1,107 @@
-# Hi, I'm Khoi Do👋
 
-I'm a `Software Engineer` with 3 years of experience in full-stack web development, software testing, and cloud technologies. I’m a versatile engineer with hands-on skills in RDI, cross-platform development, IoT, and AI-powered application development, always eager to learn and contribute to impactful projects
+<div align="center">
 
-- 🌐 Connect with me: [LinkedIn](https://www.linkedin.com/in/khoi-do04/)
-- 📧 Email: khoidm2004@gmail.com
-- 🎓 Graduated: Bachelor of Engineering, Industrial Information Technology at [@LAB University of Applied Sciences](https://lab.fi/en)
-- 📍 Currently: Master of Science, Software, Web & Cloud, Computing Sciences and Electrical Engineering at [@Tampere University](https://www.tuni.fi/en)
-- 🎯 Target: Looking for my first full-time Software Engineer position
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1400&color=7DB4FF&center=true&vCenter=true&width=640&lines=Builder;Technical+Co-founder;Hackthon+Hustler)](https://github.com/khoidm2004)
 
----
-<p align="left">
-  <img alt="programming_lang" width="300" src="https://github-stats-extended.vercel.app/api/top-langs?username=khoidm2004&layout=compact&langs_count=6&theme=tokyonight"/>
-  <img alt="streak" width="395" src="https://github-stats-extended.vercel.app/api?username=khoidm2004&rank_icon=percentile&show_icons=true&include_all_commits=true&theme=tokyonight"/>
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-khoi--do04-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/khoi-do04/)
+[![Email](https://img.shields.io/badge/Email-khoidm2004%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:khoidm2004@gmail.com)
+
+</div>
+
+<br/>
+
+## `~/whoami`
+
+```yaml
+name:      Khoi Do
+role:      Technical Co-founder & CTO
+background: Software Engineer, 3 years: full-stack web, software testing, cloud
+focus:     RDI, cross-platform development, IoT, AI-powered apps
+learning:  always, and eager to contribute to impactful projects
+```
+
+<br/>
+
+## `~/education`
+
+| | |
+|---|---|
+| 🎓 **Graduated** | B.Eng, Industrial Information Technology, [LAB University of Applied Sciences](https://lab.fi/en) |
+| 📍 **Currently** | MSc, Software, Web & Cloud (Computing Sciences and Electrical Engineering), [Tampere University](https://www.tuni.fi/en) |
+| 🚀 **Now** | Technical Co-founder & CTO at a startup |
+| 🎯 **Next** | Looking for my first full-time Software Engineer position |
+
+<br/>
+
+## `~/what-i-do`
+
+| | |
+|---|---|
+| 🚀 **Full-stack, cross-platform** | End-to-end apps, from UI to backend services |
+| ☁️ **Cloud** | Microsoft Azure, serverless architecture, scalable backends |
+| 🤖 **AI** | Multi-agent LLM pipelines that improve efficiency and cut manual work |
+| ✔️ **Testing** | Unit tests, integration tests, user flows |
+| ♾️ **DevOps & CI/CD** | Automated pipelines, testing, deployments |
+
+<br/>
+
+## `~/stack`
+
+**Core**<br/>
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+
+**Frontend & UI**<br/>
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Material UI](https://img.shields.io/badge/Material_UI-007FFF?style=for-the-badge&logo=mui&logoColor=white)
+![Chakra UI](https://img.shields.io/badge/Chakra_UI-319795?style=for-the-badge&logo=chakraui&logoColor=white)
+
+**Backend & Data**<br/>
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+**AI & LLM**<br/>
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge)
+![OpenRouter](https://img.shields.io/badge/OpenRouter-6467F2?style=for-the-badge)
+
+**Testing**<br/>
+![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+
+**DevOps & Cloud**<br/>
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+
+**Tools & Hardware**<br/>
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+
+<br/>
+
+## `~/stats`
+
+<p align="center">
+  <img alt="Top languages" height="170" src="https://github-stats-extended.vercel.app/api/top-langs?username=khoidm2004&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" />
+  <img alt="GitHub stats" height="170" src="https://github-stats-extended.vercel.app/api?username=khoidm2004&rank_icon=percentile&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true" />
 </p>
 
-
----
-# 💻 Tech Stacks
-
-### **Core Technologies**
-<p>
-  <img align="left" width="60px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
-  <img align="left" width="60px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" />         
-</p>
-
-<br/>
-<br/>
 <br/>
 
-### **Frontend Frameworks & Styling UI**
-<p>
-  <img align="left" width="60px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" />        
-  <img align="left" width="60px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" />
-  <img align="left" width="60px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/materialui/materialui-original.svg" />
-  <img align="left" width="60px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/chakraui/chakraui-original.svg" />          
-</p>
+## `~/contact`
 
-<br/>
-<br/>
-<br/>
+Open to projects and collaborations. If you're building something interesting, [say hi](mailto:khoidm2004@gmail.com).
 
-### **Backend & Databases**
-<p>
-  <img align="left" width="60px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" />        
-  <img align="left" width="60px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" />
-  <img align="left" width="60px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" />  
-  <img align="left" width="60px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" />      
-</p>
-
-<br/>
-<br/>
-<br/>
-
-### **Testing Frameworks**
-<p>
-  <img align="left" width="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jest/jest-plain.svg" />
-  <img align="left" width="60px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/playwright/playwright-original.svg" />
-</p>
-
-<br/>
-<br/>  
-<br/>
-
-### **DevOps**
-<p>
-  <img align="left" width="60px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" />     
-  <img align="left" width="60px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vercel/vercel-original.svg" />
-  <img align="left" width="60px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" />
-  <img align="left" width="70px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-plain.svg" />
-  <img align="left" width="60px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original.svg" />  
-</p>
-
-<br/>
-<br/>
-<br/>
-
-### **Others**
-<p>
-  <img align="left" width="60px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" />
-  <img align="left" width="60px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gitlab/gitlab-original.svg" />  
-  <img align="left" width="60px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/raspberrypi/raspberrypi-original.svg" /> 
-  <img align="left" width="60px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" />          
-</p>
-
-<br/>
-<br/>
-<br/>
-
----
-# My Expertise
-🚀  **Full-Stack Cross-Platform Development**: Creating end-to-end cross-platform applications from UI to backend services <br/>
-☁️  **Cloud Solutions**: Microsoft Azure, serverless architecture, and scalable cloud backends <br/>
-🤖  **AI**: Designing multi-agent LLM pipelines to improve efficiency and reduce manual work <br/>
-✔️  **Software Testing**: Covering unit tests, integration tests, and user flows <br/>
-♾️  **DevOps & CI/CD**: Automating pipelines, testing, and deployments <br/>
-🛠️  **Versatile**: Fast learner with strong adaptability <br/>
-
----
-
-# 🤝 Let’s Connect
-Open to projects, startups, or job opportunities — let’s connect!<br/>
-
+<img width="100%" src="assets/footer.svg" alt="" />
