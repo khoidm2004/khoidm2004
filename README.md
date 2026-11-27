@@ -1,7 +1,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1400&color=7DB4FF&center=true&vCenter=true&width=640&lines=Builder;Technical+Co-founder;Hackthon+Hustler)](https://github.com/khoidm2004)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7DB4FF&center=true&vCenter=true&width=640&lines=Builder;Florent+Code+League+Finalist;Hackthon+Hustler)](https://github.com/khoidm2004)
 
 <br/>
 
@@ -16,7 +16,7 @@
 
 ```yaml
 name:      Khoi Do
-role:      Technical Co-founder & CTO
+role:      Builder
 background: Software Engineer, 3 years: full-stack web, software testing, cloud
 focus:     RDI, cross-platform development, IoT, AI-powered apps
 learning:  always, and eager to contribute to impactful projects
